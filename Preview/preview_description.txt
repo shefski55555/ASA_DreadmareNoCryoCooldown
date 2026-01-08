@@ -1,0 +1,1 @@
+Removes the cooldown from Dreadmare black hole ability.
